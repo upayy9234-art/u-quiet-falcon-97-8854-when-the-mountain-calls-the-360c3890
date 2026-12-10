@@ -1,0 +1,88 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; height: 100%; overflow: hidden;
+  background: #0d141b; color: #d8e2ea;
+  font-family: "DejaVu Sans Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+#layout {
+  display: flex; gap: 14px; height: 100vh; padding: 12px;
+  align-items: stretch; justify-content: center;
+}
+#map {
+  margin: 0; padding: 10px 12px; line-height: 1.08; letter-spacing: 0;
+  font-size: min(3.05vh, 1.62vw); font-weight: 600;
+  background: #101c26; border: 2px solid #35506a; border-radius: 8px;
+  cursor: pointer; user-select: none; align-self: center;
+}
+#panel {
+  width: 415px; min-width: 350px; overflow-y: auto; padding: 12px 14px;
+  background: #12202e; border: 2px solid #35506a; border-radius: 8px;
+  font-size: 13.5px; line-height: 1.3;
+}
+#panel h1 { font-size: 19px; margin: 0; letter-spacing: 0; color: #ffd97a; }
+.sub { color: #9fc3dd; margin-bottom: 8px; }
+.row { display: flex; gap: 16px; flex-wrap: wrap; margin: 3px 0; }
+.strip { margin: 2px 0 6px; }
+.here { color: #ffd97a; }
+.dim { color: #7e97a9; }
+.quest {
+  background: #1a2f42; border-left: 4px solid #ffd97a;
+  padding: 7px 9px; margin: 7px 0;
+}
+.clue { color: #b7e3c0; margin: 5px 0; }
+.gear-chip {
+  display: inline-block; background: #23405a; border: 1px solid #4d7ca3;
+  border-radius: 10px; padding: 0 7px; margin: 2px 1px; color: #ffe9a8;
+}
+.encounter {
+  border: 2px solid #c9563c; background: #2a1a16; border-radius: 8px;
+  padding: 8px; margin: 9px 0;
+}
+.cache-box { border-color: #c9a13c; background: #26200f; }
+.enc-title { font-weight: 700; color: #ffb59d; margin-bottom: 6px; }
+.cache-box .enc-title { color: #ffd97a; }
+.opt {
+  display: block; width: 100%; text-align: left; margin: 4px 0;
+  padding: 4px 8px; font: inherit; font-size: 13.5px; cursor: pointer;
+  background: #1d2f42; color: #eaf3fa; border: 1px solid #4d7ca3; border-radius: 6px;
+}
+.opt:hover { background: #284763; }
+.opt b { color: #ffd97a; }
+.opt-detail { display: block; color: #a9c8de; font-size: 12px; }
+.outcome {
+  border: 2px solid #7ac74f; background: #16260f; border-radius: 8px;
+  padding: 9px; margin: 9px 0;
+}
+.outcome.dead { border-color: #c9563c; background: #2a1210; }
+.outcome-title { font-size: 19px; font-weight: 700; color: #ffd97a; }
+.log {
+  border-top: 1px solid #35506a; margin-top: 9px; padding-top: 7px;
+  color: #c4d6e4; min-height: 0;
+}
+.controls { color: #8fb0c7; font-size: 12.5px; margin-top: 8px; }
+.credits { color: #6f8aa0; font-size: 12px; margin-top: 5px; }
+#status {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+/* Map glyphs */
+.wall { color: #5d7d99; }
+.pine { color: #3f9e57; }
+.snow { color: #e8f4ff; }
+.ice { color: #8fd8f2; }
+.river { color: #3f8fd2; }
+.thorn { color: #b45fc9; }
+.scree { color: #c2a878; }
+.shrine { color: #7ac74f; }
+.exit { color: #ffd97a; }
+.sign { color: #b7e3c0; }
+.cache { color: #ffd97a; }
+.gate { color: #ff9d5c; }
+.grass { color: #4d7a52; }
+.path { color: #93a9ba; }
+.gear { color: #ffe9a8; background: #3a2f10; }
+.beast { color: #e06c5a; }
+.beast-near { color: #ffffff; background: #a83a26; }
+.alpha { color: #ffffff; background: #7a1f1f; }
+.objective { color: #0d141b; background: #ffd97a; }
+.player { color: #0d141b; background: #ffd97a; }
